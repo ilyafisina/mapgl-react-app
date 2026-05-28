@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@2gis/mapgl": "^1.31.1",
+    "@2gis/mapgl": "^1.73.0",
     "@2gis/mapgl-clusterer": "^2.5.0",
     "@2gis/mapgl-directions": "^2.0.1",
     "@2gis/mapgl-ruler": "^2.0.4",
@@ -14,6 +14,7 @@
     "@types/node": "^16.18.3",
     "@types/react": "^18.0.24",
     "@types/react-dom": "^18.0.8",
+    "geojson": "^0.5.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-scripts": "5.0.1",
@@ -47,6 +48,7 @@
     ]
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "prettier": "^2.7.1"
   }
 }
